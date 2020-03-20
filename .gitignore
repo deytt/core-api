@@ -1,0 +1,4 @@
+.npm
+.config
+node_modules/
+.bash_history

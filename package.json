@@ -1,0 +1,41 @@
+{
+  "name": "core-api",
+  "version": "1.0.0",
+  "description": "Core api to KontainerHub",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon --inspect=0.0.0.0 src/index.js"
+  },
+  "author": "joao.ricardo",
+  "license": "ISC",
+  "dependencies": {
+    "@std/esm": "^0.26.0",
+    "cors": "^2.8.5",
+    "ejs": "^2.7.1",
+    "enum": "^2.5.0",
+    "esm": "^3.2.25",
+    "express": "^4.17.1",
+    "express-params-handler": "^0.2.0",
+    "express-query-int": "^3.0.0",
+    "express-query-parser": "^1.0.2",
+    "express-unless": "^0.3.0",
+    "express-validator": "^5.3.1",
+    "js-logger": "^1.6.0",
+    "jsonwebtoken": "^8.5.1",
+    "lodash.set": "^4.0.0",
+    "moment": "^2.24.0",
+    "moment-timezone": "^0.5.27",
+    "nodemailer": "^6.3.0",
+    "nodemon": "^2.0.2",
+    "passport": "^0.4.0",
+    "passport-local": "^1.0.0",
+    "path": "^0.12.7",
+    "pg": "^7.11.0",
+    "ramda": "^0.26.1",
+    "rand-token": "^0.4.0",
+    "sequelize": "^5.8.8",
+    "sequelize-cli-esm": "^5.0.6",
+    "uuid": "^3.3.2"
+  }
+}
