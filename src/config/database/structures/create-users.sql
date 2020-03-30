@@ -1,0 +1,1 @@
+CREATE USER agent WITH PASSWORD 'master';
