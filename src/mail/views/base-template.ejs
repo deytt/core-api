@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <style>
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";font-weight:400;line-height:1.5;height:100vh}.bg-light{background-color:#f8f9fa}.container{display:flex;flex-direction:column;justify-content:center;max-width:640px;height:100%;margin:0 auto;padding:0 16px}.card{display:flex;flex-direction:column;background-color:#fff;background-clip:border-box;border:1px solid #00000020;border-radius:.25rem;margin-bottom:1.5rem;border-top:5px solid #0069BC}.card-body{flex:1 1 auto;padding:1.25rem}.text-center{text-align:center}h4{font-size:1.5em;margin:0}h1,h2,h3,h4,h5,h6{margin-bottom:.5rem;font-weight:500;line-height:1.2}.text-muted{color:#6c757d}p{margin-bottom:1rem}hr{box-sizing:content-box;margin-top:1rem;margin-bottom:2rem;border:0;border-top:1px solid #0000001a}a{text-decoration:none;cursor:pointer}.btn{margin:50px;font-weight:400;text-align:center;padding:.8rem 1rem;font-size:1.25rem;line-height:1.5;border-radius:.3rem}.btn-primary{color:#fff;background-color:#0069BC;}.text-small{font-size:14px}.space{margin:20px 0}
+  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+</head>
+
+<body class="bg-light">
+  <div class="container">
+
+    <div class="card">
+      <div class="card-body">
+        <%- include(template, context) %>
+      </div>
+    </div>
+
+  </div>
+  <div class="text-center text-muted">
+      <a href="<%= context.domain %>">kontainerhub.com</a>
+  </div>
+</body>
+
+</html>

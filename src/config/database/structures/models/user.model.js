@@ -1,4 +1,5 @@
 const DatabaseConfig = require('../database.config');
+const UUID = require('uuid')
 const databaseConfig = DatabaseConfig();
 
 
@@ -24,7 +25,8 @@ const UserDatabaseModel = () => {
                 email: {
                     field: "email",
                     type: SequelizeTypes.STRING,
-                    unique: true
+                    unique: true,
+                    allowNull: false
                 },
                 confirmed: {
                     field: "confirmed",
@@ -85,24 +87,26 @@ const UserDatabaseModel = () => {
         activated,
         timezone,
         blocked,
-        createdAt,
-        updatedAt,
     }) => {
         const user = await modelDefinition();
 
-        return await user.create({
-            registerCode,
-            fullName,
-            email,
-            confirmed,
-            hash,
-            salt,
-            activated,
-            timezone,
-            blocked,
-            createdAt: new Date(),
-            updatedAt: new Date(),
-        })
+        try {
+            return await user.create({
+                registerCode: UUID.v1(),
+                fullName,
+                email,
+                confirmed,
+                hash,
+                salt,
+                activated,
+                timezone,
+                blocked,
+                createdAt: new Date(),
+                updatedAt: new Date(),
+            })
+        } catch (error) {
+            return { error: error.errors[0].message }
+        }
     }
 
     return {
